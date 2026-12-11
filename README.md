@@ -1,4 +1,4 @@
-# Norm of a matrix
+<img width="1192" height="367" alt="Screenshot 2026-12-11 141207" src="https://github.com/user-attachments/assets/613b964a-7b88-43f8-8b9f-481f7660524d" /># Norm of a matrix
 ## Aim
 To write a program to find the 1-norm, 2-norm and infinity norm of the matrix and display the result in two decimal places.
 ## Equipment’s required:
@@ -10,40 +10,53 @@ To write a program to find the 1-norm, 2-norm and infinity norm of the matrix an
 	3. Print the norm of the matrix in two decimal places.
 ## Program:
 ```Python
-# Register No:
-# Developed By:
+# Register No: 212224230175
+# Developed By: Nandika S
 # 1-Norm of a Matrix
+```
+```
 
-
-
-
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+mat=np.array(eval(input()))
+ans=np.linalg.norm(mat,1)
+norm_of_matrix="{:.2f}".format(ans)
+print(norm_of_matrix)
+```
+```
 # 2-Norm of a Matrix
-
-
-
-
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+mat=np.array(eval(input()))
+ans=np.linalg.norm(mat,2)
+norm_of_matrix="{:.2f}".format(ans)
+print(norm_of_matrix)
+```
+```
 # Infinity Norm of a Matrix
-
-
-
-
-
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+mat=np.array(eval(input()))
+ans=np.linalg.norm(mat,np.inf)
+norm_of_matrix="{:.2f}".format(ans)
+print(norm_of_matrix)
 ```
 ## Output:
 ### 1-Norm of a Matrix
-<br>
-<br>
-<br>
+<img width="1192" height="367" alt="Screenshot 2026-12-11 141207" src="https://github.com/user-attachments/assets/935fb22f-7313-4a58-8e80-3759875eeb59" />
+
+
 
 ### 2-Norm of a Matrix
-<br>
-<br>
-<br>
+<img width="1196" height="396" alt="Screenshot 2026-12-11 141218" src="https://github.com/user-attachments/assets/0fe9c2e1-2607-4528-9cb7-6376cde36634" />
+
 
 ### Infinity Norm of a Matrix
-<br>
-<br>
-<br>
+<img width="1213" height="350" alt="Screenshot 2026-12-11 141227" src="https://github.com/user-attachments/assets/e2763932-430b-499e-858f-e5435c46b19a" />
+
 
 ## Result
 Thus the program for 1-norm, 2-norm and Infinity norm of a matrix are written and verified.
