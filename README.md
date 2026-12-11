@@ -1,4 +1,4 @@
-<img width="1192" height="367" alt="Screenshot 2026-12-11 141207" src="https://github.com/user-attachments/assets/613b964a-7b88-43f8-8b9f-481f7660524d" /># Norm of a matrix
+# Norm of a matrix
 ## Aim
 To write a program to find the 1-norm, 2-norm and infinity norm of the matrix and display the result in two decimal places.
 ## Equipment’s required:
